@@ -1,0 +1,22 @@
+{
+  "name": "dev.yarnspinner.unity.pqlt",
+  "version": "3.3.0",
+  "displayName": "Yarn Spinner Post-Quantum Line Tagger",
+  "description": "A line tagger for Yarn Spinner powered by the Post-Quantum algorithm ML-DSA, for safely and securely generating the tags.",
+  "unity": "2022.3",
+  "dependencies": {
+    "dev.yarnspinner.unity": "3.3.0"
+  },
+  "keywords": [
+    "Dialogue",
+    "Yarn"
+  ],
+  "author": {
+    "name": "Yarn Spinner Pty Ltd",
+    "url": "https://yarnspinner.dev"
+  },
+  "documentationUrl": "https://docs.yarnspinner.dev/yarn-spinner-for-unity/",
+  "licensesUrl": "https://docs.yarnspinner.dev/yarn-spinner-for-unity/",
+  "hideInEditor": false,
+  "type": "tool"
+}
