@@ -7,7 +7,7 @@ Finally Yarn Spinner has entered the Post-Quantum era!
 ## Installing
 
 You can install the package as a git package through the [Unity Package Manager](https://docs.unity.com/en-us/engine/6000.3/manual/packages-list/managing-packages-window/upm-ui-actions/upm-ui-giturl).
-The URL for this package is `FINALGITHUBURLHERE`.
+The URL for this package is `https://github.com/YarnSpinnerTool/YarnSpinner-Unity-Post-Quantum.git`.
 
 ## Configuring
 
