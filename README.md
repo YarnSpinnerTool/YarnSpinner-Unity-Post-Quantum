@@ -1,8 +1,12 @@
+![Yarn Spinner Post Quantum](.github/YarnSpinnerPostQuantum.jpg)
+
 # Post Quantum Line Tagger for Yarn Spinner for Unity
 
 This package contains a [custom Line Tagger](https://yarnspinner.dev/docs/unity/06-localisation-and-assets/01-localising-your-game/#1-add-line-tags), and associated Unity support infrastructure, to use the post-quantum ML-DSA algorthm to generate line tags.
 
 Finally Yarn Spinner has entered the Post-Quantum era!
+
+[Learn more on the Yarn Spinner blog](https://yarnspinner.dev/blog/post-quantum/).
 
 ## Installing
 
